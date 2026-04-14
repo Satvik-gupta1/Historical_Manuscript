@@ -1,0 +1,946 @@
+{
+  "source_image": "./U-DIADS-TL/Syr341/img-Syr341/test/031.jpg",
+  "image_id": 62,
+  "manuscript": "Syr341",
+  "total_columns_detected": 5,
+  "column": 3,
+  "crop_region": {
+    "x": 437,
+    "y": 172,
+    "width": 340,
+    "height": 1550
+  },
+  "num_lines": 62,
+  "lines": [
+    {
+      "annotation_id": 5997,
+      "bbox_global": {
+        "x": 458,
+        "y": 182,
+        "width": 298,
+        "height": 25
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 10,
+        "width": 298,
+        "height": 25
+      }
+    },
+    {
+      "annotation_id": 5995,
+      "bbox_global": {
+        "x": 456,
+        "y": 207,
+        "width": 300,
+        "height": 29
+      },
+      "bbox_local": {
+        "x": 19,
+        "y": 35,
+        "width": 300,
+        "height": 29
+      }
+    },
+    {
+      "annotation_id": 5991,
+      "bbox_global": {
+        "x": 457,
+        "y": 239,
+        "width": 300,
+        "height": 24
+      },
+      "bbox_local": {
+        "x": 20,
+        "y": 67,
+        "width": 300,
+        "height": 24
+      }
+    },
+    {
+      "annotation_id": 5989,
+      "bbox_global": {
+        "x": 455,
+        "y": 258,
+        "width": 303,
+        "height": 30
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 86,
+        "width": 303,
+        "height": 30
+      }
+    },
+    {
+      "annotation_id": 5986,
+      "bbox_global": {
+        "x": 458,
+        "y": 280,
+        "width": 306,
+        "height": 33
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 108,
+        "width": 306,
+        "height": 33
+      }
+    },
+    {
+      "annotation_id": 5983,
+      "bbox_global": {
+        "x": 460,
+        "y": 304,
+        "width": 296,
+        "height": 27
+      },
+      "bbox_local": {
+        "x": 23,
+        "y": 132,
+        "width": 296,
+        "height": 27
+      }
+    },
+    {
+      "annotation_id": 5980,
+      "bbox_global": {
+        "x": 461,
+        "y": 330,
+        "width": 295,
+        "height": 29
+      },
+      "bbox_local": {
+        "x": 24,
+        "y": 158,
+        "width": 295,
+        "height": 29
+      }
+    },
+    {
+      "annotation_id": 5977,
+      "bbox_global": {
+        "x": 458,
+        "y": 357,
+        "width": 298,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 185,
+        "width": 298,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5974,
+      "bbox_global": {
+        "x": 458,
+        "y": 386,
+        "width": 300,
+        "height": 19
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 214,
+        "width": 300,
+        "height": 19
+      }
+    },
+    {
+      "annotation_id": 5970,
+      "bbox_global": {
+        "x": 455,
+        "y": 408,
+        "width": 301,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 236,
+        "width": 301,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5968,
+      "bbox_global": {
+        "x": 458,
+        "y": 434,
+        "width": 297,
+        "height": 28
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 262,
+        "width": 297,
+        "height": 28
+      }
+    },
+    {
+      "annotation_id": 5965,
+      "bbox_global": {
+        "x": 456,
+        "y": 456,
+        "width": 299,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 19,
+        "y": 284,
+        "width": 299,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5962,
+      "bbox_global": {
+        "x": 458,
+        "y": 482,
+        "width": 300,
+        "height": 25
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 310,
+        "width": 300,
+        "height": 25
+      }
+    },
+    {
+      "annotation_id": 5959,
+      "bbox_global": {
+        "x": 452,
+        "y": 501,
+        "width": 303,
+        "height": 35
+      },
+      "bbox_local": {
+        "x": 15,
+        "y": 329,
+        "width": 303,
+        "height": 35
+      }
+    },
+    {
+      "annotation_id": 5955,
+      "bbox_global": {
+        "x": 455,
+        "y": 532,
+        "width": 300,
+        "height": 27
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 360,
+        "width": 300,
+        "height": 27
+      }
+    },
+    {
+      "annotation_id": 5954,
+      "bbox_global": {
+        "x": 454,
+        "y": 554,
+        "width": 301,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 382,
+        "width": 301,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5950,
+      "bbox_global": {
+        "x": 453,
+        "y": 576,
+        "width": 302,
+        "height": 29
+      },
+      "bbox_local": {
+        "x": 16,
+        "y": 404,
+        "width": 302,
+        "height": 29
+      }
+    },
+    {
+      "annotation_id": 5946,
+      "bbox_global": {
+        "x": 454,
+        "y": 601,
+        "width": 301,
+        "height": 24
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 429,
+        "width": 301,
+        "height": 24
+      }
+    },
+    {
+      "annotation_id": 5943,
+      "bbox_global": {
+        "x": 457,
+        "y": 623,
+        "width": 298,
+        "height": 38
+      },
+      "bbox_local": {
+        "x": 20,
+        "y": 451,
+        "width": 298,
+        "height": 38
+      }
+    },
+    {
+      "annotation_id": 5939,
+      "bbox_global": {
+        "x": 455,
+        "y": 654,
+        "width": 298,
+        "height": 25
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 482,
+        "width": 298,
+        "height": 25
+      }
+    },
+    {
+      "annotation_id": 5937,
+      "bbox_global": {
+        "x": 466,
+        "y": 678,
+        "width": 286,
+        "height": 28
+      },
+      "bbox_local": {
+        "x": 29,
+        "y": 506,
+        "width": 286,
+        "height": 28
+      }
+    },
+    {
+      "annotation_id": 5934,
+      "bbox_global": {
+        "x": 453,
+        "y": 704,
+        "width": 304,
+        "height": 29
+      },
+      "bbox_local": {
+        "x": 16,
+        "y": 532,
+        "width": 304,
+        "height": 29
+      }
+    },
+    {
+      "annotation_id": 5930,
+      "bbox_global": {
+        "x": 455,
+        "y": 735,
+        "width": 300,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 563,
+        "width": 300,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5928,
+      "bbox_global": {
+        "x": 451,
+        "y": 754,
+        "width": 305,
+        "height": 35
+      },
+      "bbox_local": {
+        "x": 14,
+        "y": 582,
+        "width": 305,
+        "height": 35
+      }
+    },
+    {
+      "annotation_id": 5925,
+      "bbox_global": {
+        "x": 453,
+        "y": 780,
+        "width": 299,
+        "height": 33
+      },
+      "bbox_local": {
+        "x": 16,
+        "y": 608,
+        "width": 299,
+        "height": 33
+      }
+    },
+    {
+      "annotation_id": 5922,
+      "bbox_global": {
+        "x": 454,
+        "y": 803,
+        "width": 297,
+        "height": 39
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 631,
+        "width": 297,
+        "height": 39
+      }
+    },
+    {
+      "annotation_id": 5919,
+      "bbox_global": {
+        "x": 456,
+        "y": 833,
+        "width": 296,
+        "height": 31
+      },
+      "bbox_local": {
+        "x": 19,
+        "y": 661,
+        "width": 296,
+        "height": 31
+      }
+    },
+    {
+      "annotation_id": 5916,
+      "bbox_global": {
+        "x": 453,
+        "y": 855,
+        "width": 298,
+        "height": 29
+      },
+      "bbox_local": {
+        "x": 16,
+        "y": 683,
+        "width": 298,
+        "height": 29
+      }
+    },
+    {
+      "annotation_id": 5912,
+      "bbox_global": {
+        "x": 454,
+        "y": 886,
+        "width": 299,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 714,
+        "width": 299,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5909,
+      "bbox_global": {
+        "x": 448,
+        "y": 908,
+        "width": 308,
+        "height": 31
+      },
+      "bbox_local": {
+        "x": 11,
+        "y": 736,
+        "width": 308,
+        "height": 31
+      }
+    },
+    {
+      "annotation_id": 5906,
+      "bbox_global": {
+        "x": 454,
+        "y": 940,
+        "width": 301,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 768,
+        "width": 301,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5903,
+      "bbox_global": {
+        "x": 455,
+        "y": 963,
+        "width": 299,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 791,
+        "width": 299,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5902,
+      "bbox_global": {
+        "x": 453,
+        "y": 980,
+        "width": 302,
+        "height": 26
+      },
+      "bbox_local": {
+        "x": 16,
+        "y": 808,
+        "width": 302,
+        "height": 26
+      }
+    },
+    {
+      "annotation_id": 5898,
+      "bbox_global": {
+        "x": 451,
+        "y": 1004,
+        "width": 303,
+        "height": 36
+      },
+      "bbox_local": {
+        "x": 14,
+        "y": 832,
+        "width": 303,
+        "height": 36
+      }
+    },
+    {
+      "annotation_id": 5895,
+      "bbox_global": {
+        "x": 455,
+        "y": 1031,
+        "width": 303,
+        "height": 27
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 859,
+        "width": 303,
+        "height": 27
+      }
+    },
+    {
+      "annotation_id": 5892,
+      "bbox_global": {
+        "x": 454,
+        "y": 1059,
+        "width": 301,
+        "height": 28
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 887,
+        "width": 301,
+        "height": 28
+      }
+    },
+    {
+      "annotation_id": 5889,
+      "bbox_global": {
+        "x": 455,
+        "y": 1079,
+        "width": 301,
+        "height": 35
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 907,
+        "width": 301,
+        "height": 35
+      }
+    },
+    {
+      "annotation_id": 5885,
+      "bbox_global": {
+        "x": 451,
+        "y": 1106,
+        "width": 304,
+        "height": 34
+      },
+      "bbox_local": {
+        "x": 14,
+        "y": 934,
+        "width": 304,
+        "height": 34
+      }
+    },
+    {
+      "annotation_id": 5883,
+      "bbox_global": {
+        "x": 456,
+        "y": 1128,
+        "width": 303,
+        "height": 33
+      },
+      "bbox_local": {
+        "x": 19,
+        "y": 956,
+        "width": 303,
+        "height": 33
+      }
+    },
+    {
+      "annotation_id": 5878,
+      "bbox_global": {
+        "x": 447,
+        "y": 1154,
+        "width": 311,
+        "height": 24
+      },
+      "bbox_local": {
+        "x": 10,
+        "y": 982,
+        "width": 311,
+        "height": 24
+      }
+    },
+    {
+      "annotation_id": 5876,
+      "bbox_global": {
+        "x": 448,
+        "y": 1179,
+        "width": 310,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 11,
+        "y": 1007,
+        "width": 310,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5873,
+      "bbox_global": {
+        "x": 454,
+        "y": 1206,
+        "width": 306,
+        "height": 27
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 1034,
+        "width": 306,
+        "height": 27
+      }
+    },
+    {
+      "annotation_id": 5870,
+      "bbox_global": {
+        "x": 448,
+        "y": 1228,
+        "width": 312,
+        "height": 27
+      },
+      "bbox_local": {
+        "x": 11,
+        "y": 1056,
+        "width": 312,
+        "height": 27
+      }
+    },
+    {
+      "annotation_id": 5867,
+      "bbox_global": {
+        "x": 451,
+        "y": 1252,
+        "width": 308,
+        "height": 28
+      },
+      "bbox_local": {
+        "x": 14,
+        "y": 1080,
+        "width": 308,
+        "height": 28
+      }
+    },
+    {
+      "annotation_id": 5864,
+      "bbox_global": {
+        "x": 455,
+        "y": 1280,
+        "width": 304,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 1108,
+        "width": 304,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5861,
+      "bbox_global": {
+        "x": 458,
+        "y": 1306,
+        "width": 301,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 1134,
+        "width": 301,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5858,
+      "bbox_global": {
+        "x": 455,
+        "y": 1333,
+        "width": 301,
+        "height": 20
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 1161,
+        "width": 301,
+        "height": 20
+      }
+    },
+    {
+      "annotation_id": 5855,
+      "bbox_global": {
+        "x": 455,
+        "y": 1347,
+        "width": 299,
+        "height": 25
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 1175,
+        "width": 299,
+        "height": 25
+      }
+    },
+    {
+      "annotation_id": 5852,
+      "bbox_global": {
+        "x": 455,
+        "y": 1374,
+        "width": 302,
+        "height": 23
+      },
+      "bbox_local": {
+        "x": 18,
+        "y": 1202,
+        "width": 302,
+        "height": 23
+      }
+    },
+    {
+      "annotation_id": 5849,
+      "bbox_global": {
+        "x": 458,
+        "y": 1401,
+        "width": 298,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 1229,
+        "width": 298,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5846,
+      "bbox_global": {
+        "x": 450,
+        "y": 1427,
+        "width": 306,
+        "height": 21
+      },
+      "bbox_local": {
+        "x": 13,
+        "y": 1255,
+        "width": 306,
+        "height": 21
+      }
+    },
+    {
+      "annotation_id": 5843,
+      "bbox_global": {
+        "x": 456,
+        "y": 1448,
+        "width": 299,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 19,
+        "y": 1276,
+        "width": 299,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5840,
+      "bbox_global": {
+        "x": 460,
+        "y": 1477,
+        "width": 297,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 23,
+        "y": 1305,
+        "width": 297,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5837,
+      "bbox_global": {
+        "x": 460,
+        "y": 1501,
+        "width": 307,
+        "height": 18
+      },
+      "bbox_local": {
+        "x": 23,
+        "y": 1329,
+        "width": 307,
+        "height": 18
+      }
+    },
+    {
+      "annotation_id": 5834,
+      "bbox_global": {
+        "x": 454,
+        "y": 1518,
+        "width": 303,
+        "height": 31
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 1346,
+        "width": 303,
+        "height": 31
+      }
+    },
+    {
+      "annotation_id": 5831,
+      "bbox_global": {
+        "x": 461,
+        "y": 1541,
+        "width": 298,
+        "height": 27
+      },
+      "bbox_local": {
+        "x": 24,
+        "y": 1369,
+        "width": 298,
+        "height": 27
+      }
+    },
+    {
+      "annotation_id": 5828,
+      "bbox_global": {
+        "x": 454,
+        "y": 1572,
+        "width": 308,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 1400,
+        "width": 308,
+        "height": 22
+      }
+    },
+    {
+      "annotation_id": 5825,
+      "bbox_global": {
+        "x": 451,
+        "y": 1593,
+        "width": 310,
+        "height": 29
+      },
+      "bbox_local": {
+        "x": 14,
+        "y": 1421,
+        "width": 310,
+        "height": 29
+      }
+    },
+    {
+      "annotation_id": 5822,
+      "bbox_global": {
+        "x": 454,
+        "y": 1615,
+        "width": 307,
+        "height": 25
+      },
+      "bbox_local": {
+        "x": 17,
+        "y": 1443,
+        "width": 307,
+        "height": 25
+      }
+    },
+    {
+      "annotation_id": 5819,
+      "bbox_global": {
+        "x": 459,
+        "y": 1641,
+        "width": 299,
+        "height": 26
+      },
+      "bbox_local": {
+        "x": 22,
+        "y": 1469,
+        "width": 299,
+        "height": 26
+      }
+    },
+    {
+      "annotation_id": 5816,
+      "bbox_global": {
+        "x": 458,
+        "y": 1671,
+        "width": 303,
+        "height": 18
+      },
+      "bbox_local": {
+        "x": 21,
+        "y": 1499,
+        "width": 303,
+        "height": 18
+      }
+    },
+    {
+      "annotation_id": 5813,
+      "bbox_global": {
+        "x": 456,
+        "y": 1690,
+        "width": 304,
+        "height": 22
+      },
+      "bbox_local": {
+        "x": 19,
+        "y": 1518,
+        "width": 304,
+        "height": 22
+      }
+    }
+  ]
+}

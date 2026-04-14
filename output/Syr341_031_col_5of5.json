@@ -1,0 +1,46 @@
+{
+  "source_image": "./U-DIADS-TL/Syr341/img-Syr341/test/031.jpg",
+  "image_id": 62,
+  "manuscript": "Syr341",
+  "total_columns_detected": 5,
+  "column": 5,
+  "crop_region": {
+    "x": 1151,
+    "y": 578,
+    "width": 77,
+    "height": 127
+  },
+  "num_lines": 2,
+  "lines": [
+    {
+      "annotation_id": 5948,
+      "bbox_global": {
+        "x": 1193,
+        "y": 588,
+        "width": 25,
+        "height": 101
+      },
+      "bbox_local": {
+        "x": 42,
+        "y": 10,
+        "width": 25,
+        "height": 101
+      }
+    },
+    {
+      "annotation_id": 5947,
+      "bbox_global": {
+        "x": 1161,
+        "y": 590,
+        "width": 27,
+        "height": 105
+      },
+      "bbox_local": {
+        "x": 10,
+        "y": 12,
+        "width": 27,
+        "height": 105
+      }
+    }
+  ]
+}
